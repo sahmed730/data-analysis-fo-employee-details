@@ -1,0 +1,79 @@
+Power BI Dashboard – Employee & Salary Analysis
+Project Overview
+
+This Power BI dashboard presents an interactive analysis of employee data, focusing on salary distribution, demographic segmentation, and monthly trends. The dashboard is designed to support data-driven decision-making by enabling users to explore insights through dynamic filtering and visual analytics.
+
+Objectives
+
+Analyze employee salary distribution across different income ranges
+
+Understand workforce demographics based on multiple attributes
+
+Identify monthly trends and patterns in employee data
+
+Enable interactive data exploration using slicers
+
+Key Features
+
+Interactive slicers for:
+
+Gender
+
+Marital Status
+
+Travel Frequency
+
+State
+
+Department
+
+Salary Analysis:
+
+Employee count by salary range
+
+Identification of dominant salary brackets
+
+Demographic Insights:
+
+Category-wise distribution using pie and donut charts
+
+Percentage-based comparison for better clarity
+
+Trend Analysis:
+
+Monthly employee count trends displayed using a line chart
+
+Highlights peak and low activity periods
+
+Visualizations Used
+
+Bar Chart – Salary range vs employee count
+
+Pie Chart – Category distribution
+
+Donut Chart – Percentage comparison
+
+Line Chart – Monthly trend analysis
+
+Tools and Technologies
+
+Power BI Desktop
+
+Data Modeling
+
+DAX Measures
+
+Interactive Visual Design
+
+GitHub File Hosting Note
+
+Power BI (.pbix) files cannot be previewed directly on GitHub. Therefore, the project file is hosted externally using Google Drive.
+
+Project File Access
+
+Google Drive Link:
+https://drive.google.com/drive/folders/1QMPYsIuIIwM3xbzHW4QH4KwpXxb4wkxQ?usp=sharing
+
+Author
+
+Ahmed Ali
